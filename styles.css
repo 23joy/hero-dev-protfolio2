@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    max-width: 1140px;
+    margin: auto;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;    
+}
+nav .menu{
+    align-items: center;
+}
+nav ul li{
+    list-style: none;
+}
+nav ul a{
+    text-decoration: none;
+}
+nav .li-content{
+    display: flex;
+}
+nav ul{
+    display: flex;
+    gap: 51px;
+
+}
+.btn{
+    background-color: #fd6e0a;
+    border: none;
+    border-radius: 5px;
+    width: 150px;
+    height: 65px;
+} 
+.color{
+    color: #fd6e0a;
+}
+nav .content{
+    font-size: 45px;
+}
+/* hero container   */
+#hero{
+   display: flex;
+  
+   justify-content: space-between;
+   margin: 46px 38px 0 230px;
+   max-width:97%;
+   width: 1332px;
+   margin: auto;
+   
+}
+/* header{
+    background-image: url(images/developer.png) ,url(images/header_bg.png);
+   background-repeat: no-repeat;
+   background-position: left top ,right bottom; 
+}*/
+#hero .img-content img{
+    max-width: 584px;
+    vertical-align: middle;
+}
+/* About-container   */
+#About{
+    margin-top: 130px;
+    align-items: center;
+    background-color: antiquewhite; 
+    margin-bottom: 130px;
+}
+#About .About-info{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+#About .About-section{
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 131px 156px;
+
+}
+.heading-section {
+    max-width: 827px;
+    text-align: center;
+    margin: 0 auto;
+    
+}
+.heading-section h2{
+    font-size: 35px;
+    font-weight: bold;
+    
+
+}
+.heading-section p{
+    font-size: 18px;
+    margin-top: 30px;
+    
+}
+.About-card p{
+    font-size: 20px;
+}
+.About-card h3{
+    font-size: 20px;
+    font-weight: bold;
+}
+.skills-container{
+    max-width: 1140px;
+    margin: 0 auto;
+    margin-bottom: 50px;
+}
+.skill-box{
+    display: flex;
+    gap: 24px;
+    margin-top: 50px;
+}
+.skill-card{
+    padding: 30px;
+    max-width: 267px;
+   border: none;
+    box-shadow: 0 6px 10px 0 #9b99993b;
+}
+.skill-card img{
+    margin-bottom: 30px;
+    max-width: 44px;
+}
+.skill-card h3{
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.skill-card p{
+    font-size: 16px;
+    color: dimgray;
+}
+ 
+
+
+
+
+
+
+
+
+
