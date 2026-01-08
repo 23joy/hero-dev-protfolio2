@@ -47,16 +47,17 @@ nav .content{
   
    justify-content: space-between;
    margin: 46px 38px 0 230px;
-   max-width:97%;
-   width: 1332px;
-   margin: auto;
    
 }
-/* header{
+.hero-content{
+    max-width: 1332px;
+    margin: auto;
+}
+ header{
     background-image: url(images/developer.png) ,url(images/header_bg.png);
    background-repeat: no-repeat;
-   background-position: left top ,right bottom; 
-}*/
+   background-position: 23px 38px,right bottom; 
+}
 #hero .img-content img{
     max-width: 584px;
     vertical-align: middle;
@@ -132,7 +133,95 @@ nav .content{
     font-size: 16px;
     color: dimgray;
 }
- 
+
+/* resume-section */
+.resume-content{
+    display: flex;
+    margin-top: 113px;
+    gap: 24px;
+}
+.section-title{
+    font-size: 30px;
+    margin-bottom: 30px;
+    font-weight: bold;
+    color: #474747;
+}
+.resume-card{
+    margin-bottom: 30px;
+    max-width: 511px;
+    margin-right: 47px;
+}
+.card-title{
+  font-size: 25px;
+  font-weight: bold;
+  color: #474747; 
+  margin-bottom: 10px; 
+}
+.card-text{
+    font-size: 20px;
+    font-weight: 600;
+    color: #757575;
+    margin-bottom: 20px;
+}
+.card-info{
+    font-size:16px ;
+    color: #757575;
+    line-height: 28px;
+}
+hr{
+    margin: 30px 0;
+}
+
+#resume{
+    margin: 130px;
+}
+.btn2{
+   text-align: center;  
+}
+#footer-section{
+    display: flex;
+    gap: 117px;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+footer{
+    background-color: #FFF8F3;
+    margin-top: 130px;
+    padding: 130px 0;
+}
+.footer-content h2{
+    max-width: 227px;
+    font-size: 35px;
+    font-weight: bold;
+    color: #181818;
+    margin-bottom: 20px;
+}
+.footer-content p{
+    max-width: 562px;
+    font-size: 16px;
+    color: #474747;
+    margin-bottom: 20px;
+   
+}
+.icon img{
+    margin-right: 24px;
+}
+.footer-form input[type="text"] ,.footer-form  textarea{
+    width:461px;
+    padding: 18px 31px;
+    margin-bottom: 24px;
+    border: none;
+    border-radius: 5px;
+    color: #757575;
+}
+
+#footer-section{
+   max-width: 1140px;
+   margin: 0 auto;
+}
+.footer-content{
+   max-width: 562px;
+}
 
 
 
